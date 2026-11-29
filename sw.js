@@ -1,4 +1,4 @@
-const CACHE_NAME = "diwali-chit-pwa-v1";
+const CACHE_NAME = "diwali-chit-pwa-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -35,7 +35,6 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for members.json so live passbook updates appear when online
   if (url.pathname.endsWith("members.json")) {
     event.respondWith(
       fetch(event.request)
@@ -49,7 +48,6 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Cache-first for app shell & catalog
   event.respondWith(
     caches.match(event.request).then((cached) => cached || fetch(event.request))
   );

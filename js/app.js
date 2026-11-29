@@ -51,6 +51,63 @@
     return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(text)}`;
   }
 
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function getCategorySvg(category) {
+    switch (category) {
+      case "Flower Pots":
+        return `<svg viewBox="0 0 36 36" width="24" height="24" aria-hidden="true">
+          <path d="M18 14 L10 32 Q18 35 26 32 Z" fill="#f59e0b" stroke="#fde68a" stroke-width="1.2"/>
+          <path d="M18 13 V4 M18 13 C14 8, 10 6, 7 8 M18 13 C22 8, 26 6, 29 8" stroke="#fde047" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+          <circle cx="18" cy="4" r="1.8" fill="#fff"/>
+          <circle cx="7" cy="8" r="1.6" fill="#fb7185"/>
+          <circle cx="29" cy="8" r="1.6" fill="#22d3ee"/>
+        </svg>`;
+      case "Ground Chakkar":
+        return `<svg viewBox="0 0 36 36" width="24" height="24" aria-hidden="true">
+          <circle cx="18" cy="18" r="11" fill="#1e1b4b" stroke="#22d3ee" stroke-width="2.4"/>
+          <path d="M18 18 m0 -3 a3 3 0 1 1 -3 3 a6 6 0 1 1 6 6 a9 9 0 1 1 -9 -9" fill="none" stroke="#fde047" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="2.2" fill="#fb7185"/>
+        </svg>`;
+      case "Sparklers":
+      case "Twinkling Star":
+        return `<svg viewBox="0 0 36 36" width="24" height="24" aria-hidden="true">
+          <line x1="8" y1="28" x2="21" y2="15" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+          <g stroke="#fde047" stroke-width="1.8" stroke-linecap="round">
+            <line x1="23" y1="13" x2="23" y2="4"/><line x1="23" y1="13" x2="32" y2="13"/>
+            <line x1="23" y1="13" x2="30" y2="6"/><line x1="23" y1="13" x2="16" y2="6"/>
+            <line x1="23" y1="13" x2="30" y2="20"/>
+          </g>
+          <circle cx="23" cy="13" r="2.5" fill="#fff"/>
+        </svg>`;
+      case "Fly Rockets":
+      case "Single Pipe Shots":
+      case "Repeating Shots":
+        return `<svg viewBox="0 0 36 36" width="24" height="24" aria-hidden="true">
+          <path d="M18 4 L24 14 H12 Z" fill="#fb7185"/>
+          <rect x="14" y="14" width="8" height="12" rx="1.5" fill="#fbbf24"/>
+          <line x1="18" y1="26" x2="18" y2="33" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="18" cy="4" r="1.8" fill="#fff"/>
+        </svg>`;
+      default:
+        return `<svg viewBox="0 0 36 36" width="24" height="24" aria-hidden="true">
+          <circle cx="18" cy="18" r="4" fill="#fde047"/>
+          <g stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="11" x2="18" y2="5"/><line x1="18" y1="25" x2="18" y2="31"/>
+            <line x1="11" y1="18" x2="5" y2="18"/><line x1="25" y1="18" x2="31" y2="18"/>
+            <line x1="13" y1="13" x2="9" y2="9"/><line x1="23" y1="23" x2="27" y2="27"/>
+            <line x1="23" y1="13" x2="27" y2="9"/><line x1="13" y1="23" x2="9" y2="27"/>
+          </g>
+        </svg>`;
+    }
+  }
+
   function initStaticContent() {
     document.getElementById("shop-name").textContent = cfg.shopName;
     document.getElementById("shop-subtitle").textContent = cfg.shopSubtitle;
@@ -67,7 +124,6 @@
       .map((label, idx) => `<option value="${idx + 1}">${escapeHtml(label)}</option>`)
       .join("");
 
-    // Check if optional QR image exists
     const qrImg = document.getElementById("merchant-qr-img");
     qrImg.addEventListener("load", () => {
       qrImg.classList.remove("hidden");
@@ -77,14 +133,6 @@
       qrImg.classList.add("hidden");
       document.getElementById("qr-fallback").classList.remove("hidden");
     });
-  }
-
-  function escapeHtml(str) {
-    return String(str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
   }
 
   // Navigation
@@ -196,10 +244,13 @@
         const qty = state.cart[item.id] || 0;
         return `
           <div class="item-card">
-            <div>
-              <div class="item-meta">#${item.id} • ${escapeHtml(item.category)} • ${escapeHtml(item.unit)}</div>
-              <div class="item-name">${escapeHtml(item.name)}</div>
-              <div class="item-price">₹${item.price}${item.note ? ` <small style="font-weight:500;color:#6b5e57">(${escapeHtml(item.note)})</small>` : ""}</div>
+            <div class="item-left">
+              <div class="item-icon-box">${getCategorySvg(item.category)}</div>
+              <div>
+                <div class="item-meta">#${item.id} • ${escapeHtml(item.category)} • ${escapeHtml(item.unit)}</div>
+                <div class="item-name">${escapeHtml(item.name)}</div>
+                <div class="item-price">₹${item.price}${item.note ? ` <small style="font-weight:500;color:#b3add6">(${escapeHtml(item.note)})</small>` : ""}</div>
+              </div>
             </div>
             <div class="qty-controls">
               <button class="qty-btn" type="button" data-item-id="${item.id}" data-qty-delta="-1" aria-label="Decrease quantity">−</button>
@@ -273,7 +324,7 @@
         computedTotal += lineTotal;
         return `
           <div class="combo-row">
-            <span>${entry.qty} × ${escapeHtml(item.name)} <small style="color:#6b5e57">(₹${item.price})</small></span>
+            <span>${entry.qty} × ${escapeHtml(item.name)} <small style="color:#b3add6">(₹${item.price})</small></span>
             <strong>₹${lineTotal}</strong>
           </div>
         `;
@@ -285,7 +336,7 @@
       subtitle: `${combo.subtitle} • Total Value: ₹${computedTotal.toLocaleString("en-IN")}`,
       bodyHtml: rowsHtml,
       footerHtml: `
-        <button id="load-combo-btn" class="btn btn-primary full" type="button">Load into My Box Estimator</button>
+        <button id="load-combo-btn" class="btn btn-cyan full" type="button">Load into My Box Estimator</button>
         <button id="combo-pay-btn" class="btn btn-gold full" type="button">Pay Monthly Installment</button>
       `
     });
@@ -320,9 +371,9 @@
     const goldDiff = cfg.schemes.gold.totalValue - total;
 
     const allowanceHtml = `
-      <div class="info-card" style="margin-bottom:10px;background:#fffaf5">
+      <div class="info-card" style="margin-bottom:10px;background:#231f4a">
         <strong>Chit Allowance Check:</strong><br/>
-        <small>
+        <small style="color:#d6d1f0">
           • Silver Plan (₹3,300): ${silverDiff >= 0 ? `₹${silverDiff} remaining` : `₹${Math.abs(silverDiff)} extra`}<br/>
           • Gold Plan (₹5,500): ${goldDiff >= 0 ? `₹${goldDiff} remaining` : `₹${Math.abs(goldDiff)} extra`}
         </small>
@@ -400,10 +451,10 @@
       container.innerHTML = `
         <div class="info-card">
           <h3>No Passbook Found for ${escapeHtml(phone || "this number")}</h3>
-          <p style="font-size:0.9rem;color:#6b5e57">
+          <p style="font-size:0.9rem;color:#b3add6">
             New member? Make your first installment on the <strong>Pay GPay</strong> tab and save your receipt to start tracking on this phone.
           </p>
-          <button class="btn btn-primary" type="button" onclick="document.querySelector('[data-tab=pay]').click()">
+          <button class="btn btn-gold" type="button" onclick="document.querySelector('[data-tab=pay]').click()">
             Go to Pay GPay
           </button>
         </div>
@@ -427,7 +478,6 @@
       };
     }
 
-    // Merge local self-recorded payments
     const mergedPayments = member.payments.map((p) => {
       const localMatch = localUserPayments.find((lp) => lp.month === p.month);
       if (localMatch && p.status !== "paid") {
@@ -454,7 +504,7 @@
           <div class="month-tile ${p.status}">
             <div>${escapeHtml(label)}</div>
             <div class="month-status">${statusText}</div>
-            ${p.date ? `<small style="color:#4b5563">${escapeHtml(p.date)}</small>` : ""}
+            ${p.date ? `<small style="color:#b3add6">${escapeHtml(p.date)}</small>` : ""}
           </div>
         `;
       })
@@ -465,14 +515,14 @@
         <div class="section-head" style="margin-top:0">
           <div>
             <h3 style="margin:0">${escapeHtml(member.name)}</h3>
-            <small style="color:#6b5e57">${escapeHtml(scheme.name)} • Code: <strong>${escapeHtml(member.referralCode)}</strong></small>
+            <small style="color:#b3add6">${escapeHtml(scheme.name)} • Code: <strong style="color:#fde047">${escapeHtml(member.referralCode)}</strong></small>
           </div>
           <span class="pill-muted">${paidCount}/10 Paid</span>
         </div>
 
         <div style="font-size:0.9rem">
           Paid so far: <strong>₹${paidAmount.toLocaleString("en-IN")}</strong> / ₹${scheme.totalPaid.toLocaleString("en-IN")}
-          (Diwali Value: <strong>₹${scheme.totalValue.toLocaleString("en-IN")}</strong>)
+          (Diwali Value: <strong style="color:#fde047">₹${scheme.totalValue.toLocaleString("en-IN")}</strong>)
         </div>
         <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
 
