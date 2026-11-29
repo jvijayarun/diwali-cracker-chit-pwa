@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#7c1d18" />
+  <meta name="description" content="10-Month Diwali Cracker Savings Scheme (₹300 & ₹500/month), Price List, Referral Bonus, Passbook & GPay Payment." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Cracker Chit" />
+
+  <title>Diwali Cracker Chit Club — Schemes, Price List &amp; GPay</title>
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header (App Bar) -->
+    <header class="top-header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">🪔</div>
+          <div>
+            <h1 id="shop-name">Diwali Cracker Chit Club</h1>
+            <p id="shop-subtitle" class="brand-sub">10-Month Savings Scheme &amp; Price List</p>
+          </div>
+        </div>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <button class="nav-btn active" data-tab="schemes">Schemes</button>
+          <button class="nav-btn" data-tab="catalog">Price List</button>
+          <button class="nav-btn" data-tab="passbook">Passbook</button>
+          <button class="nav-btn" data-tab="pay">Pay GPay</button>
+        </nav>
+
+        <button id="install-btn" class="install-pill hidden" type="button">
+          ⬇ Install App
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="main-content">
+      <!-- TAB 1: SCHEMES & HOME -->
+      <section id="tab-schemes" class="tab-panel active" aria-labelledby="schemes-heading">
+        <div class="hero-card">
+          <span class="hero-tag">✨ Diwali 2027 Advance Club</span>
+          <h2 id="schemes-heading">Save Monthly. Celebrate Bigger.</h2>
+          <p id="shop-tagline" class="hero-copy">
+            Pay ₹300 or ₹500 for 10 months and get <strong>10% extra crackers FREE</strong> at Diwali—no last-minute price hikes!
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-gold" data-goto="pay">Pay via GPay</button>
+            <button class="btn btn-outline-light" data-goto="catalog">Browse Price List</button>
+          </div>
+        </div>
+
+        <!-- Two Chit Schemes -->
+        <div class="section-head">
+          <h3>Choose Your 10-Month Scheme</h3>
+          <span class="pill-muted">10 Installments</span>
+        </div>
+
+        <div class="scheme-grid">
+          <article class="scheme-card silver">
+            <div class="scheme-top">
+              <span class="scheme-badge">Popular</span>
+              <h4>Silver Family Plan</h4>
+              <div class="scheme-price">₹300<span>/month × 10</span></div>
+            </div>
+            <ul class="scheme-perks">
+              <li>You pay total: <strong>₹3,000</strong></li>
+              <li>You get crackers worth: <strong>₹3,300</strong> (+10% Bonus)</li>
+              <li>Delivery: Free local pickup or pooled drop</li>
+              <li>Referral bonus: <strong>₹50 free crackers</strong> / friend</li>
+            </ul>
+            <div class="scheme-actions">
+              <button class="btn btn-primary full" data-pay-scheme="silver">Pay ₹300 with GPay</button>
+              <button class="btn btn-secondary full" data-view-combo="silver">View ₹3,300 Combo Pack</button>
+            </div>
+          </article>
+
+          <article class="scheme-card gold">
+            <div class="scheme-top">
+              <span class="scheme-badge gold-badge">Best Value</span>
+              <h4>Gold Celebration Plan</h4>
+              <div class="scheme-price">₹500<span>/month × 10</span></div>
+            </div>
+            <ul class="scheme-perks">
+              <li>You pay total: <strong>₹5,000</strong></li>
+              <li>You get crackers worth: <strong>₹5,500</strong> (+10% Bonus)</li>
+              <li>Delivery: <strong>Free local home delivery</strong></li>
+              <li>Referral bonus: <strong>₹100 free crackers</strong> / friend</li>
+            </ul>
+            <div class="scheme-actions">
+              <button class="btn btn-gold full" data-pay-scheme="gold">Pay ₹500 with GPay</button>
+              <button class="btn btn-secondary full" data-view-combo="gold">View ₹5,500 Combo Pack</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Referral Banner -->
+        <div class="referral-card">
+          <div class="referral-icon" aria-hidden="true">🎁</div>
+          <div class="referral-body">
+            <h3>Refer Friends &amp; Earn Free Crackers!</h3>
+            <p>
+              Earn <strong>₹50 worth of free crackers</strong> for every ₹300/mo friend and
+              <strong>₹100 worth of free crackers</strong> for every ₹500/mo friend who completes the scheme.
+            </p>
+            <button id="share-referral-home" class="btn btn-primary btn-sm" type="button">
+              Share on WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <!-- Rules Card -->
+        <div class="info-card">
+          <h3>Scheme Rules &amp; Assurance</h3>
+          <ul id="rules-list" class="rules-list"></ul>
+          <div class="join-bar">
+            <a id="join-whatsapp-link" class="btn btn-whatsapp full" href="#" target="_blank" rel="noopener">
+              💬 Join New Member on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: PRICE LIST & BOX ESTIMATOR -->
+      <section id="tab-catalog" class="tab-panel" aria-labelledby="catalog-heading">
+        <div class="section-head">
+          <h2 id="catalog-heading">Cracker Price List</h2>
+          <span id="catalog-count" class="pill-muted">163 Items</span>
+        </div>
+
+        <div class="catalog-controls">
+          <input
+            id="catalog-search"
+            class="input"
+            type="search"
+            placeholder="Search crackers (e.g. Sparklers, Peacock, Spinner, 1000 Wala)..."
+            aria-label="Search crackers"
+          />
+          <div id="category-pills" class="category-pills" role="tablist" aria-label="Filter by category"></div>
+        </div>
+
+        <div id="catalog-list" class="catalog-list"></div>
+
+        <!-- Sticky Estimator Bar -->
+        <div id="cart-bar" class="cart-bar hidden">
+          <div class="cart-summary">
+            <strong id="cart-count-label">0 items</strong>
+            <span id="cart-total-label">₹0</span>
+          </div>
+          <div class="cart-actions">
+            <button id="open-cart-btn" class="btn btn-gold btn-sm" type="button">Review Box</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: PASSBOOK -->
+      <section id="tab-passbook" class="tab-panel" aria-labelledby="passbook-heading">
+        <div class="section-head">
+          <h2 id="passbook-heading">My Chit Passbook</h2>
+          <span class="pill-muted">10-Month Tracker</span>
+        </div>
+
+        <div class="info-card">
+          <label class="field-label" for="passbook-phone">Enter Registered Mobile Number</label>
+          <div class="inline-form">
+            <input
+              id="passbook-phone"
+              class="input"
+              type="tel"
+              inputmode="numeric"
+              maxlength="10"
+              placeholder="10-digit mobile number"
+              value="9876543210"
+            />
+            <button id="lookup-passbook-btn" class="btn btn-primary" type="button">Check</button>
+          </div>
+          <div class="demo-chips">
+            <span>Quick demo:</span>
+            <button class="chip-btn" type="button" data-demo-phone="9876543210">Silver (9876543210)</button>
+            <button class="chip-btn" type="button" data-demo-phone="9123456789">Gold (9123456789)</button>
+          </div>
+        </div>
+
+        <div id="passbook-result"></div>
+      </section>
+
+      <!-- TAB 4: PAY GPAY -->
+      <section id="tab-pay" class="tab-panel" aria-labelledby="pay-heading">
+        <div class="section-head">
+          <h2 id="pay-heading">Pay Installment via GPay</h2>
+          <span class="pill-muted">0% UPI Fee</span>
+        </div>
+
+        <div class="info-card">
+          <div class="plan-toggle" role="group" aria-label="Select installment amount">
+            <button class="plan-opt active" type="button" data-amount="300" data-plan="Silver (₹300/mo)">
+              ₹300<span>Silver Plan</span>
+            </button>
+            <button class="plan-opt" type="button" data-amount="500" data-plan="Gold (₹500/mo)">
+              ₹500<span>Gold Plan</span>
+            </button>
+            <button class="plan-opt" type="button" data-amount="custom" data-plan="Custom Amount">
+              Other<span>Custom ₹</span>
+            </button>
+          </div>
+
+          <div id="custom-amount-wrap" class="field hidden">
+            <label class="field-label" for="pay-custom-amount">Enter Amount (₹)</label>
+            <input id="pay-custom-amount" class="input" type="number" min="10" step="10" value="300" />
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label class="field-label" for="pay-name">Your Name</label>
+              <input id="pay-name" class="input" type="text" placeholder="e.g. Arun Kumar" />
+            </div>
+            <div class="field">
+              <label class="field-label" for="pay-phone">Mobile Number</label>
+              <input id="pay-phone" class="input" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile" />
+            </div>
+            <div class="field">
+              <label class="field-label" for="pay-month">Installment Month</label>
+              <select id="pay-month" class="input"></select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="pay-ref-by">Referred By (Optional)</label>
+              <input id="pay-ref-by" class="input" type="text" placeholder="Friend's name or code" />
+            </div>
+          </div>
+
+          <!-- Primary GPay Link -->
+          <div class="gpay-box">
+            <div class="upi-row">
+              <div>
+                <div class="upi-label">Merchant UPI ID</div>
+                <strong id="display-upi-id">yourshop@okaxis</strong>
+              </div>
+              <button id="copy-upi-btn" class="btn btn-secondary btn-sm" type="button">Copy UPI</button>
+            </div>
+
+            <a id="gpay-deep-link" class="btn btn-gpay full" href="#">
+              <span class="gpay-dot" aria-hidden="true">G</span>
+              Pay <span id="pay-btn-amount">₹300</span> via Google Pay / UPI
+            </a>
+
+            <p class="hint-text">
+              On Android, tapping above opens Google Pay / your UPI app with ₹<span id="hint-amount">300</span> pre-filled.
+              If paying from another phone, scan your Merchant QR below.
+            </p>
+
+            <div class="qr-card" id="qr-card">
+              <img id="merchant-qr-img" src="assets/gpay-qr.png" alt="Google Pay Merchant QR" class="hidden" />
+              <div id="qr-fallback" class="qr-fallback">
+                <div class="qr-badge">GPay for Business QR</div>
+                <p>Add your downloaded Merchant QR image at <code>assets/gpay-qr.png</code> to display it here.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Confirm Payment Step -->
+          <div class="confirm-step">
+            <h4>Step 2: Confirm Payment</h4>
+            <div class="field">
+              <label class="field-label" for="pay-utr">UPI Reference / UTR Number (Optional)</label>
+              <input id="pay-utr" class="input" type="text" placeholder="Last 4–12 digits from GPay receipt" />
+            </div>
+            <div class="confirm-actions">
+              <a id="whatsapp-confirm-btn" class="btn btn-whatsapp full" href="#" target="_blank" rel="noopener">
+                ✅ Send Receipt on WhatsApp
+              </a>
+              <button id="save-local-receipt-btn" class="btn btn-secondary full" type="button">
+                Save to My Passbook (This Phone)
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <button class="bnav-btn active" data-tab="schemes">
+        <span aria-hidden="true">🪔</span>
+        <span>Schemes</span>
+      </button>
+      <button class="bnav-btn" data-tab="catalog">
+        <span aria-hidden="true">🧨</span>
+        <span>Price List</span>
+      </button>
+      <button class="bnav-btn" data-tab="passbook">
+        <span aria-hidden="true">📒</span>
+        <span>Passbook</span>
+      </button>
+      <button class="bnav-btn" data-tab="pay">
+        <span aria-hidden="true">💳</span>
+        <span>Pay GPay</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal: Combo Viewer & Box Estimator -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-title">Combo Details</h3>
+          <p id="modal-subtitle" class="modal-sub"></p>
+        </div>
+        <button id="close-modal-btn" class="icon-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

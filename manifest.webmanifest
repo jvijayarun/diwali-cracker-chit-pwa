@@ -1,0 +1,25 @@
+{
+  "name": "Diwali Cracker Chit Club",
+  "short_name": "Cracker Chit",
+  "description": "10-Month Diwali Cracker Savings Scheme (₹300 & ₹500/mo), Price List, Passbook & GPay Payments.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffaf5",
+  "theme_color": "#7c1d18",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

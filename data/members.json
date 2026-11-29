@@ -1,0 +1,47 @@
+{
+  "members": [
+    {
+      "phone": "9876543210",
+      "name": "Arun Kumar (Demo)",
+      "scheme": "silver",
+      "referralCode": "DIWALI-ARUN",
+      "referrals": [
+        { "name": "Karthik R", "scheme": "silver", "status": "Active" },
+        { "name": "Priya S", "scheme": "gold", "status": "Active" }
+      ],
+      "payments": [
+        { "month": 1, "status": "paid", "date": "2027-01-05", "ref": "701234567891" },
+        { "month": 2, "status": "paid", "date": "2027-02-04", "ref": "704567891234" },
+        { "month": 3, "status": "paid", "date": "2027-03-06", "ref": "707891234567" },
+        { "month": 4, "status": "due", "date": "", "ref": "" },
+        { "month": 5, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 6, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 7, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 8, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 9, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 10, "status": "upcoming", "date": "", "ref": "" }
+      ]
+    },
+    {
+      "phone": "9123456789",
+      "name": "Divya Lakshmi (Demo)",
+      "scheme": "gold",
+      "referralCode": "DIWALI-DIVYA",
+      "referrals": [
+        { "name": "Suresh M", "scheme": "gold", "status": "Active" }
+      ],
+      "payments": [
+        { "month": 1, "status": "paid", "date": "2027-01-03", "ref": "701122334455" },
+        { "month": 2, "status": "paid", "date": "2027-02-02", "ref": "702233445566" },
+        { "month": 3, "status": "due", "date": "", "ref": "" },
+        { "month": 4, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 5, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 6, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 7, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 8, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 9, "status": "upcoming", "date": "", "ref": "" },
+        { "month": 10, "status": "upcoming", "date": "", "ref": "" }
+      ]
+    }
+  ]
+}
