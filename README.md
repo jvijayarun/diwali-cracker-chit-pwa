@@ -1,6 +1,6 @@
-# Diwali Cracker Chit Club — PWA
+# Venkatesa Crackers — Diwali Chit PWA
 
-A lightweight, installable **Progressive Web App (PWA)** for running a 10-month Diwali Cracker Savings Scheme (`₹300/month` and `₹500/month`) with an identical website and mobile-app look and feel.
+A lightweight, installable **Progressive Web App (PWA)** for **Venkatesa Crackers** to run a 10-month Diwali Cracker Savings Scheme (`₹300/month` and `₹500/month`) with an identical website and mobile-app look and feel.
 
 ## Features
 - **10-Month Schemes:** Silver (`₹300/mo → ₹3,300` crackers) & Gold (`₹500/mo → ₹5,500` crackers) with curated combo packs.

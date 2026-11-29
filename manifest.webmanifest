@@ -1,7 +1,7 @@
 {
-  "name": "Diwali Cracker Chit Club",
-  "short_name": "Cracker Chit",
-  "description": "10-Month Diwali Cracker Savings Scheme (₹300 & ₹500/mo), Price List, Passbook & GPay Payments.",
+  "name": "Venkatesa Crackers — Diwali Chit Club",
+  "short_name": "Venkatesa",
+  "description": "Venkatesa Crackers 10-Month Diwali Savings Scheme (₹300 & ₹500/mo), Price List, Passbook & GPay Payments.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

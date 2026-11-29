@@ -1,4 +1,4 @@
-const CACHE_NAME = "diwali-chit-pwa-v2";
+const CACHE_NAME = "venkatesa-crackers-pwa-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const CORE_ASSETS = [
   "./js/catalog-data.js",
   "./js/app.js",
   "./data/members.json",
+  "./assets/venkatesa-logo.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png"
 ];

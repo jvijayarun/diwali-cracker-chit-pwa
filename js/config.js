@@ -3,14 +3,14 @@
  * Update your shop name, Google Pay for Business UPI ID, and WhatsApp number here.
  */
 window.SHOP_CONFIG = {
-  shopName: "Diwali Cracker Chit Club",
-  shopSubtitle: "10-Month Savings Scheme & Price List",
+  shopName: "Venkatesa Crackers",
+  shopSubtitle: "10-Month Diwali Chit Club & Price List",
   tagline: "Pay Monthly • Get 10% Extra Crackers • Zero Last-Minute Rush",
   city: "Mangalampettai & Nearby Areas",
 
   // IMPORTANT: Replace with your Google Pay for Business (Merchant) UPI ID
   upiId: "yourshop@okaxis",
-  upiMerchantName: "Diwali Cracker Chit Club",
+  upiMerchantName: "Venkatesa Crackers",
 
   // Replace with your 10-digit WhatsApp number prefixed with country code 91
   whatsappNumber: "919999999999",
