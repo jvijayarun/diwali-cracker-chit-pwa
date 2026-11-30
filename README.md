@@ -4,7 +4,7 @@ A lightweight, installable **Progressive Web App (PWA)** for **Venkatesa Cracker
 
 ## Features
 - **10-Month Schemes:** Silver (`₹300/mo → ₹3,300` crackers) & Gold (`₹500/mo → ₹5,500` crackers) with curated combo packs.
-- **Full Price List & Box Estimator:** Searchable catalog of 163 cracker items with category filters and WhatsApp box sharing.
+- **Full Price List & Box Estimator:** Searchable catalog of 166 cracker items with category filters and WhatsApp box sharing.
 - **Member Passbook:** 10-month installment tracker + referral bonus counter backed by `data/members.json` and local phone storage.
 - **Simple GPay Payment:** 1-tap `upi://pay` deep link + optional Merchant QR display (`assets/gpay-qr.png`) + WhatsApp payment receipt confirmation.
 - **Installable Without Play Store:** Works directly in Chrome/Safari and installs onto Android/iOS home screens with offline caching via `sw.js`.
