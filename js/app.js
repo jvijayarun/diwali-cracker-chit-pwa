@@ -174,8 +174,8 @@
     document.getElementById("share-scheme-home").addEventListener("click", () => {
       const msg =
         `🪔 Join ${cfg.shopName} 10-Month Diwali Chit!\n` +
-        `• ₹300/mo → ₹3,300 Crackers\n` +
-        `• ₹500/mo → ₹5,500 Crackers\n` +
+        `• ₹300/mo → ₹3,300 Crackers (+10% Bonus)\n` +
+        `• ₹500/mo → ₹5,000 Crackers + 2g Pure Silver Coin FREE!\n` +
         `3 Pack Options: Kids Special, Kids + Night Shots, All-in-One Family!\n` +
         `Check schemes & pay via GPay: ${window.location.href}`;
       window.open(buildWhatsAppUrl(msg), "_blank", "noopener");
@@ -375,7 +375,7 @@
         <strong>Chit Allowance Check:</strong><br/>
         <small style="color:#d6d1f0">
           • Silver Plan (₹3,300): ${silverDiff >= 0 ? `₹${silverDiff} remaining` : `₹${Math.abs(silverDiff)} extra`}<br/>
-          • Gold Plan (₹5,500): ${goldDiff >= 0 ? `₹${goldDiff} remaining` : `₹${Math.abs(goldDiff)} extra`}
+          • Gold Plan (₹5,000 + 2g Silver Coin): ${goldDiff >= 0 ? `₹${goldDiff} remaining` : `₹${Math.abs(goldDiff)} extra`}
         </small>
       </div>
     `;
@@ -517,7 +517,7 @@
 
         <div style="font-size:0.9rem">
           Paid so far: <strong>₹${paidAmount.toLocaleString("en-IN")}</strong> / ₹${scheme.totalPaid.toLocaleString("en-IN")}
-          (Diwali Value: <strong style="color:#fde047">₹${scheme.totalValue.toLocaleString("en-IN")}</strong>)
+          (Diwali Value: <strong style="color:#fde047">₹${scheme.totalValue.toLocaleString("en-IN")}${scheme.silverCoinGrams ? ` + ${scheme.silverCoinGrams}g Silver Coin` : ""}</strong>)
         </div>
         <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
 

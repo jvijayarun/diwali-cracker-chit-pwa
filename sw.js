@@ -1,12 +1,12 @@
-const CACHE_NAME = "venkatesa-crackers-pwa-v5";
+const CACHE_NAME = "venkatesa-crackers-pwa-v6";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./css/styles.css",
-  "./js/config.js",
-  "./js/catalog-data.js",
-  "./js/app.js",
+  "./css/styles.css?v=6",
+  "./js/config.js?v=6",
+  "./js/catalog-data.js?v=6",
+  "./js/app.js?v=6",
   "./data/members.json",
   "./assets/venkatesa-logo.png",
   "./icons/icon-192.png",
@@ -36,20 +36,24 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.endsWith("members.json")) {
+  // Cache-first for static image icons/logos
+  if (url.pathname.includes("/icons/") || url.pathname.includes("/assets/")) {
     event.respondWith(
-      fetch(event.request)
-        .then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          return res;
-        })
-        .catch(() => caches.match(event.request))
+      caches.match(event.request).then((cached) => cached || fetch(event.request))
     );
     return;
   }
 
+  // Network-first with cache fallback for HTML, JS, CSS, and JSON so updates show immediately
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    fetch(event.request)
+      .then((res) => {
+        if (res && res.ok) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return res;
+      })
+      .catch(() => caches.match(event.request))
   );
 });

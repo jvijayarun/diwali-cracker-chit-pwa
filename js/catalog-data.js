@@ -206,62 +206,67 @@ window.COMBO_PACKS = {
     subtitle: "For ₹300/month Plan (₹3,000 paid → ₹3,300 crackers)",
     totalValue: 3300,
     items: [
-      { id: 139, qty: 2 }, // 7Cm Electric = 30
-      { id: 141, qty: 2 }, // 10Cm Electric = 60
-      { id: 145, qty: 3 }, // 12Cm Electric = 180
-      { id: 146, qty: 2 }, // 12Cm Crackling = 120
       { id: 150, qty: 2 }, // 15Cm Electric = 160
       { id: 151, qty: 2 }, // 15Cm Red = 200
-      { id: 154, qty: 1 }, // 30Cm Electric = 100
-      { id: 2, qty: 2 },   // Flower pots Big = 200
+      { id: 152, qty: 1 }, // 15Cm Green = 100
+      { id: 3, qty: 1 },   // Flower pots Special = 150
       { id: 10, qty: 1 },  // Flower pots Super Deluxe (5Pcs) = 450
-      { id: 14, qty: 3 },  // Chakkar Big = 210
+      { id: 16, qty: 2 },  // Chakkar Special = 280
       { id: 20, qty: 2 },  // Twinkling star 1 1/2 = 120
-      { id: 21, qty: 2 },  // Twinkling star 4 = 300
+      { id: 21, qty: 1 },  // Twinkling star 4 = 150
+      { id: 22, qty: 2 },  // Kuruvi = 20
       { id: 23, qty: 2 },  // 3 1/2 Lakshmi = 40
       { id: 24, qty: 2 },  // 4' Lakshmi = 50
       { id: 30, qty: 2 },  // 2 Sound Crackers = 100
-      { id: 53, qty: 2 },  // Sunshine Red Bijili 100pcs = 160
+      { id: 48, qty: 1 },  // Hydro Bomb = 100
+      { id: 53, qty: 1 },  // Sunshine Red Bijili 100pcs = 80
+      { id: 43, qty: 1 },  // 1000 Wala = 450
       { id: 165, qty: 2 }, // Baby Rocket = 130
       { id: 54, qty: 1 },  // Rocket Bomb = 120
       { id: 166, qty: 2 }, // 10" Pencil = 130
-      { id: 115, qty: 1 }, // Spinner mix = 180
       { id: 67, qty: 1 },  // Helicopter = 180
       { id: 58, qty: 1 },  // Snake Tablet = 60
-      { id: 56, qty: 2 }   // Magic Pops = 20
+      { id: 56, qty: 2 },  // Magic Pops = 20
+      { id: 55, qty: 2 },  // Electric Stone = 20
+      { id: 122, qty: 1 }, // 7 Shot Robo = 30
+      { id: 128, qty: 1 }, // 1" Chota Fancy = 60
+      { id: 135, qty: 1 }  // Funtastic 10 in one = 100
     ]
   },
   gold: {
     title: "Gold Celebration Combo",
-    subtitle: "For ₹500/month Plan (₹5,000 paid → ₹5,500 crackers)",
-    totalValue: 5500,
+    subtitle: "For ₹500/month Plan (₹5,000 crackers + 2g Pure Silver Coin FREE)",
+    totalValue: 5000,
     items: [
-      { id: 141, qty: 3 }, // 10Cm Electric = 90
-      { id: 145, qty: 3 }, // 12Cm Electric = 180
-      { id: 149, qty: 2 }, // 12Cm Super Mix = 160
+      { id: 150, qty: 2 }, // 15Cm Electric = 160
       { id: 151, qty: 2 }, // 15Cm Red = 200
       { id: 152, qty: 2 }, // 15Cm Green = 200
-      { id: 158, qty: 1 }, // 30cm Super mix = 100
-      { id: 160, qty: 1 }, // 50Cm Colour Super Mix = 250
-      { id: 2, qty: 3 },   // Flower pots Big = 300
-      { id: 5, qty: 1 },   // Flower pots Colour Koti = 250
-      { id: 10, qty: 2 },  // Flower pots Super Deluxe (5Pcs) = 900
-      { id: 14, qty: 3 },  // Chakkar Big = 210
+      { id: 154, qty: 1 }, // 30Cm Electric = 100
+      { id: 158, qty: 2 }, // 30cm Super mix = 200
+      { id: 3, qty: 1 },   // Flower pots Special = 150
+      { id: 10, qty: 1 },  // Flower pots Super Deluxe (5Pcs) = 450
       { id: 16, qty: 2 },  // Chakkar Special = 280
       { id: 20, qty: 2 },  // Twinkling star 1 1/2 = 120
       { id: 21, qty: 2 },  // Twinkling star 4 = 300
-      { id: 54, qty: 2 },  // Rocket Bomb = 240
-      { id: 165, qty: 2 }, // Baby Rocket = 130
-      { id: 166, qty: 2 }, // 10" Pencil = 130
-      { id: 167, qty: 1 }, // 12 Shot Colour = 260
-      { id: 30, qty: 2 },  // 2 Sound Crackers = 100
-      { id: 24, qty: 2 },  // 4' Lakshmi = 50
+      { id: 22, qty: 2 },  // Kuruvi = 20
       { id: 23, qty: 2 },  // 3 1/2 Lakshmi = 40
+      { id: 24, qty: 2 },  // 4' Lakshmi = 50
+      { id: 30, qty: 2 },  // 2 Sound Crackers = 100
+      { id: 48, qty: 1 },  // Hydro Bomb = 100
       { id: 53, qty: 2 },  // Sunshine Red Bijili 100pcs = 160
-      { id: 115, qty: 1 }, // Spinner mix = 180
+      { id: 43, qty: 1 },  // 1000 Wala = 450
+      { id: 165, qty: 2 }, // Baby Rocket = 130
+      { id: 54, qty: 2 },  // Rocket Bomb = 240
+      { id: 166, qty: 2 }, // 10" Pencil = 130
       { id: 67, qty: 1 },  // Helicopter = 180
-      { id: 64, qty: 1 },  // Butterfly = 180
-      { id: 91, qty: 1 },  // Mini Peacock = 210
+      { id: 71, qty: 1 },  // Photo Flash = 150
+      { id: 58, qty: 1 },  // Snake Tablet = 60
+      { id: 56, qty: 3 },  // Magic Pops = 30
+      { id: 55, qty: 2 },  // Electric Stone = 20
+      { id: 122, qty: 2 }, // 7 Shot Robo = 60
+      { id: 128, qty: 1 }, // 1" Chota Fancy = 60
+      { id: 167, qty: 1 }, // 12 Shot Colour = 260
+      { id: 124, qty: 1 }, // 30 Shot Multicolour = 500
       { id: 135, qty: 1 }  // Funtastic 10 in one = 100
     ]
   }

@@ -33,9 +33,10 @@ window.SHOP_CONFIG = {
       monthlyAmount: 500,
       months: 10,
       totalPaid: 5000,
-      bonusPercent: 10,
-      totalValue: 5500,
-      deliveryNote: "Free local home delivery included"
+      bonusPercent: 0,
+      totalValue: 5000,
+      silverCoinGrams: 2,
+      deliveryNote: "Free local home delivery included + 2g Pure Silver Coin FREE"
     }
   },
 
@@ -54,7 +55,7 @@ window.SHOP_CONFIG = {
 
   rules: [
     "Pay monthly installment between the 1st and 10th of each month via GPay.",
-    "Complete all 10 months to unlock the 10% extra cracker bonus.",
+    "Complete all 10 months to unlock the 10% extra crackers (Silver Plan) or 2g Pure Silver Coin FREE (Gold Plan).",
     "No cash refunds after stock booking in August; incomplete members receive crackers equal to the amount paid."
   ]
 };
