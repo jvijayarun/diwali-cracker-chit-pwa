@@ -1,4 +1,4 @@
-const CACHE_NAME = "venkatesa-crackers-pwa-v4";
+const CACHE_NAME = "venkatesa-crackers-pwa-v5";
 const CORE_ASSETS = [
   "./",
   "./index.html",

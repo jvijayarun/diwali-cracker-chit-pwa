@@ -25,9 +25,7 @@ window.SHOP_CONFIG = {
       totalPaid: 3000,
       bonusPercent: 10,
       totalValue: 3300,
-      deliveryNote: "Free local pickup or pooled delivery (₹60–₹100)",
-      referralCrackerBonus: 50,
-      referralCashAlt: 30
+      deliveryNote: "Free local pickup or pooled delivery (₹60–₹100)"
     },
     gold: {
       id: "gold",
@@ -37,9 +35,7 @@ window.SHOP_CONFIG = {
       totalPaid: 5000,
       bonusPercent: 10,
       totalValue: 5500,
-      deliveryNote: "Free local home delivery included",
-      referralCrackerBonus: 100,
-      referralCashAlt: 50
+      deliveryNote: "Free local home delivery included"
     }
   },
 
@@ -59,7 +55,6 @@ window.SHOP_CONFIG = {
   rules: [
     "Pay monthly installment between the 1st and 10th of each month via GPay.",
     "Complete all 10 months to unlock the 10% extra cracker bonus.",
-    "Referral bonus (₹50 / ₹100 free crackers) is credited to your Diwali box once your referred friend completes the scheme.",
     "No cash refunds after stock booking in August; incomplete members receive crackers equal to the amount paid."
   ]
 };

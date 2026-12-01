@@ -171,12 +171,12 @@
       btn.addEventListener("click", () => openComboModal(btn.dataset.viewCombo));
     });
 
-    document.getElementById("share-referral-home").addEventListener("click", () => {
+    document.getElementById("share-scheme-home").addEventListener("click", () => {
       const msg =
         `🪔 Join ${cfg.shopName} 10-Month Diwali Chit!\n` +
         `• ₹300/mo → ₹3,300 Crackers\n` +
         `• ₹500/mo → ₹5,500 Crackers\n` +
-        `Refer friends & get ₹50–₹100 FREE crackers!\n` +
+        `3 Pack Options: Kids Special, Kids + Night Shots, All-in-One Family!\n` +
         `Check schemes & pay via GPay: ${window.location.href}`;
       window.open(buildWhatsAppUrl(msg), "_blank", "noopener");
     });
@@ -491,11 +491,6 @@
     const paidAmount = paidCount * scheme.monthlyAmount;
     const pct = Math.round((paidCount / 10) * 100);
 
-    const referralBonusValue = (member.referrals || []).reduce((sum, ref) => {
-      const refScheme = cfg.schemes[ref.scheme] || cfg.schemes.silver;
-      return sum + refScheme.referralCrackerBonus;
-    }, 0);
-
     const tilesHtml = mergedPayments
       .map((p) => {
         const label = cfg.monthLabels[p.month - 1] || `Month ${p.month}`;
@@ -515,7 +510,7 @@
         <div class="section-head" style="margin-top:0">
           <div>
             <h3 style="margin:0">${escapeHtml(member.name)}</h3>
-            <small style="color:#b3add6">${escapeHtml(scheme.name)} • Code: <strong style="color:#fde047">${escapeHtml(member.referralCode)}</strong></small>
+            <small style="color:#b3add6">${escapeHtml(scheme.name)}</small>
           </div>
           <span class="pill-muted">${paidCount}/10 Paid</span>
         </div>
@@ -527,17 +522,6 @@
         <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
 
         <div class="months-grid">${tilesHtml}</div>
-      </div>
-
-      <div class="referral-card">
-        <div class="referral-icon" aria-hidden="true">🤝</div>
-        <div class="referral-body">
-          <h3>Your Referrals: ${(member.referrals || []).length}</h3>
-          <p>
-            Earned Referral Bonus: <strong>₹${referralBonusValue} worth of FREE crackers</strong>!
-            Share your code <strong>${escapeHtml(member.referralCode)}</strong> with friends.
-          </p>
-        </div>
       </div>
     `;
   }
@@ -567,7 +551,6 @@
     const phone = document.getElementById("pay-phone").value.replace(/\D/g, "") || "NA";
     const monthNum = document.getElementById("pay-month").value;
     const monthLabel = cfg.monthLabels[Number(monthNum) - 1] || `Month ${monthNum}`;
-    const refBy = document.getElementById("pay-ref-by").value.trim();
     const utr = document.getElementById("pay-utr").value.trim();
 
     document.getElementById("pay-btn-amount").textContent = `₹${amount}`;
@@ -590,7 +573,6 @@
       `Month: ${monthLabel}\n` +
       `Amount Paid: ₹${amount}\n` +
       (utr ? `UPI Ref/UTR: ${utr}\n` : "") +
-      (refBy ? `Referred By: ${refBy}\n` : "") +
       `Please update my passbook.`;
 
     document.getElementById("whatsapp-confirm-btn").href = buildWhatsAppUrl(waMsg);
@@ -608,7 +590,7 @@
       });
     });
 
-    ["pay-custom-amount", "pay-name", "pay-phone", "pay-month", "pay-ref-by", "pay-utr"].forEach((id) => {
+    ["pay-custom-amount", "pay-name", "pay-phone", "pay-month", "pay-utr"].forEach((id) => {
       document.getElementById(id).addEventListener("input", updatePaymentLinks);
       document.getElementById(id).addEventListener("change", updatePaymentLinks);
     });
