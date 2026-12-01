@@ -23,9 +23,10 @@ window.SHOP_CONFIG = {
       monthlyAmount: 300,
       months: 10,
       totalPaid: 3000,
-      bonusPercent: 10,
-      totalValue: 3300,
-      deliveryNote: "Free local pickup or pooled delivery (₹60–₹100)"
+      bonusPercent: 0,
+      totalValue: 3000,
+      silverCoinGrams: 1,
+      deliveryNote: "Free local pickup or pooled delivery (₹60–₹100) + 1g Pure Silver Coin FREE"
     },
     gold: {
       id: "gold",
@@ -55,7 +56,7 @@ window.SHOP_CONFIG = {
 
   rules: [
     "Pay monthly installment between the 1st and 10th of each month via GPay.",
-    "Complete all 10 months to unlock the 10% extra crackers (Silver Plan) or 2g Pure Silver Coin FREE (Gold Plan).",
+    "Complete all 10 months to unlock your FREE Pure Silver Coin (1g for Silver Plan / 2g for Gold Plan).",
     "No cash refunds after stock booking in August; incomplete members receive crackers equal to the amount paid."
   ]
 };

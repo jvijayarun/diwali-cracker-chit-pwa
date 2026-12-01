@@ -174,7 +174,7 @@
     document.getElementById("share-scheme-home").addEventListener("click", () => {
       const msg =
         `🪔 Join ${cfg.shopName} 10-Month Diwali Chit!\n` +
-        `• ₹300/mo → ₹3,300 Crackers (+10% Bonus)\n` +
+        `• ₹300/mo → ₹3,000 Crackers + 1g Pure Silver Coin FREE!\n` +
         `• ₹500/mo → ₹5,000 Crackers + 2g Pure Silver Coin FREE!\n` +
         `3 Pack Options: Kids Special, Kids + Night Shots, All-in-One Family!\n` +
         `Check schemes & pay via GPay: ${window.location.href}`;
@@ -374,7 +374,7 @@
       <div class="info-card" style="margin-bottom:10px;background:#231f4a">
         <strong>Chit Allowance Check:</strong><br/>
         <small style="color:#d6d1f0">
-          • Silver Plan (₹3,300): ${silverDiff >= 0 ? `₹${silverDiff} remaining` : `₹${Math.abs(silverDiff)} extra`}<br/>
+          • Silver Plan (₹3,000 + 1g Silver Coin): ${silverDiff >= 0 ? `₹${silverDiff} remaining` : `₹${Math.abs(silverDiff)} extra`}<br/>
           • Gold Plan (₹5,000 + 2g Silver Coin): ${goldDiff >= 0 ? `₹${goldDiff} remaining` : `₹${Math.abs(goldDiff)} extra`}
         </small>
       </div>

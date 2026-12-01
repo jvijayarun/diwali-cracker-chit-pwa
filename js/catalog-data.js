@@ -203,15 +203,15 @@ window.CATALOG_ITEMS = [
 window.COMBO_PACKS = {
   silver: {
     title: "Silver Family Combo",
-    subtitle: "For ₹300/month Plan (₹3,000 paid → ₹3,300 crackers)",
-    totalValue: 3300,
+    subtitle: "For ₹300/month Plan (₹3,000 crackers + 1g Pure Silver Coin FREE)",
+    totalValue: 3000,
     items: [
       { id: 150, qty: 2 }, // 15Cm Electric = 160
-      { id: 151, qty: 2 }, // 15Cm Red = 200
+      { id: 151, qty: 1 }, // 15Cm Red = 100
       { id: 152, qty: 1 }, // 15Cm Green = 100
       { id: 3, qty: 1 },   // Flower pots Special = 150
       { id: 10, qty: 1 },  // Flower pots Super Deluxe (5Pcs) = 450
-      { id: 16, qty: 2 },  // Chakkar Special = 280
+      { id: 16, qty: 1 },  // Chakkar Special = 140
       { id: 20, qty: 2 },  // Twinkling star 1 1/2 = 120
       { id: 21, qty: 1 },  // Twinkling star 4 = 150
       { id: 22, qty: 2 },  // Kuruvi = 20
@@ -225,7 +225,6 @@ window.COMBO_PACKS = {
       { id: 54, qty: 1 },  // Rocket Bomb = 120
       { id: 166, qty: 2 }, // 10" Pencil = 130
       { id: 67, qty: 1 },  // Helicopter = 180
-      { id: 58, qty: 1 },  // Snake Tablet = 60
       { id: 56, qty: 2 },  // Magic Pops = 20
       { id: 55, qty: 2 },  // Electric Stone = 20
       { id: 122, qty: 1 }, // 7 Shot Robo = 30
