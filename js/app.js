@@ -174,8 +174,8 @@
     document.getElementById("share-scheme-home").addEventListener("click", () => {
       const msg =
         `🪔 Join ${cfg.shopName} 10-Month Diwali Chit!\n` +
-        `• ₹300/mo → ₹3,000 Crackers + FREE Gift (Hot Box / Kettle / Gold Covering Haram) + Small Sweet Box!\n` +
-        `• ₹500/mo → ₹5,000 Crackers + FREE Gift (Hair Dryer / Iron Box / Gold Covering Haram) + Small Sweet Box!\n` +
+        `• Silver Plan (₹300/mo × 10) → FREE Gift (Hot Box / Kettle / Gold Covering Haram) + Small Sweet Box!\n` +
+        `• Gold Plan (₹500/mo × 10) → FREE Gift (Hair Dryer / Iron Box / Gold Covering Haram) + Small Sweet Box!\n` +
         `3 Pack Options: Kids Special, Kids + Night Shots, All-in-One Family!\n` +
         `Check schemes & pay via GPay: ${window.location.href}`;
       window.open(buildWhatsAppUrl(msg), "_blank", "noopener");

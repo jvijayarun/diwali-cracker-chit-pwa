@@ -1,13 +1,13 @@
-const CACHE_NAME = "venkatesa-crackers-pwa-v8";
+const CACHE_NAME = "venkatesa-crackers-pwa-v9";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./brochure.html",
   "./manifest.webmanifest",
-  "./css/styles.css?v=8",
-  "./js/config.js?v=8",
-  "./js/catalog-data.js?v=8",
-  "./js/app.js?v=8",
+  "./css/styles.css?v=9",
+  "./js/config.js?v=9",
+  "./js/catalog-data.js?v=9",
+  "./js/app.js?v=9",
   "./data/members.json",
   "./assets/venkatesa-logo.png",
   "./icons/icon-192.png",
