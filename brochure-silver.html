@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venkatesa Crackers — Silver Coin Brochure</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px 12px 36px;
+      background: #070612;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #f8f6ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      max-width: 520px;
+      width: 100%;
+    }
+
+    .tbtn {
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      background: #1a163a;
+      color: #fde68a;
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .tbtn.primary {
+      background: linear-gradient(135deg, #fde047, #f59e0b);
+      color: #161026;
+      border-color: transparent;
+    }
+
+    .poster {
+      position: relative;
+      width: 100%;
+      max-width: 500px;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(244, 63, 94, 0.24), transparent 34%),
+        radial-gradient(circle at 84% 10%, rgba(34, 211, 238, 0.22), transparent 34%),
+        radial-gradient(circle at 50% 92%, rgba(251, 191, 36, 0.18), transparent 40%),
+        linear-gradient(180deg, #100d28 0%, #17123b 52%, #0d0a21 100%);
+      border: 2.5px solid #fbbf24;
+      border-radius: 26px;
+      padding: 22px 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), inset 0 0 0 1px rgba(253, 224, 71, 0.25);
+      overflow: hidden;
+    }
+
+    .poster-header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .logo-ring {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 8px;
+      border-radius: 50%;
+      border: 2px solid #fbbf24;
+      box-shadow: 0 0 20px rgba(251, 191, 36, 0.45);
+      overflow: hidden;
+      background: #0f0d24;
+    }
+
+    .logo-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .poster-header h1 {
+      margin: 0;
+      font-size: 1.7rem;
+      letter-spacing: 0.5px;
+      font-weight: 900;
+      background: linear-gradient(180deg, #fffbeb 0%, #fde047 52%, #f59e0b 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .ribbon-sub {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 5px 16px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #cbd5e1, #fef3c7, #cbd5e1);
+      color: #161026;
+      font-size: 0.78rem;
+      font-weight: 900;
+      letter-spacing: 0.8px;
+    }
+
+    .plan-box {
+      border-radius: 18px;
+      padding: 16px 14px;
+      margin-bottom: 14px;
+      background: rgba(16, 13, 40, 0.88);
+      text-align: center;
+    }
+
+    .plan-box.silver {
+      border: 1.5px solid rgba(148, 163, 184, 0.65);
+      box-shadow: 0 0 18px rgba(148, 163, 184, 0.16);
+    }
+
+    .plan-box.gold {
+      border: 1.5px solid rgba(251, 191, 36, 0.78);
+      box-shadow: 0 0 22px rgba(251, 191, 36, 0.2);
+    }
+
+    .plan-pill {
+      display: inline-block;
+      font-size: 0.92rem;
+      font-weight: 900;
+      padding: 6px 18px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .silver .plan-pill {
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid #cbd5e1;
+      color: #f8fafc;
+    }
+
+    .gold .plan-pill {
+      background: rgba(58, 36, 12, 0.9);
+      border: 1px solid #fbbf24;
+      color: #fde68a;
+    }
+
+    .offer-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(35, 31, 74, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .gold .offer-badge {
+      border-color: rgba(251, 191, 36, 0.42);
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.16), rgba(35, 31, 74, 0.9));
+    }
+
+    .offer-text {
+      text-align: left;
+    }
+
+    .offer-main {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: #fde047;
+      line-height: 1.3;
+    }
+
+    .silver .offer-main {
+      color: #e2e8f0;
+    }
+
+    .offer-sub {
+      margin-top: 3px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #a5f3fc;
+    }
+
+    .packs-bar {
+      background: rgba(35, 31, 74, 0.88);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      border-radius: 16px;
+      padding: 11px 12px;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .packs-bar strong {
+      display: block;
+      font-size: 0.8rem;
+      color: #fde047;
+      margin-bottom: 3px;
+    }
+
+    .packs-bar span {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #f8f6ff;
+    }
+
+    .poster-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .gpay-pill {
+      flex: 1;
+      text-align: center;
+      background: linear-gradient(135deg, #fde047, #f59e0b);
+      color: #161026;
+      font-weight: 900;
+      font-size: 0.84rem;
+      padding: 11px 12px;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .poster { box-shadow: none; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="tbtn" href="index.html">← Back to App</a>
+    <a class="tbtn" href="brochure.html">Gift Brochure</a>
+    <button class="tbtn primary" type="button" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <article class="poster" aria-label="Venkatesa Crackers Silver Coin Brochure">
+    <header class="poster-header">
+      <div class="logo-ring">
+        <img src="assets/venkatesa-logo.png" alt="Venkatesa Crackers Logo" />
+      </div>
+      <h1>VENKATESA CRACKERS</h1>
+      <div class="ribbon-sub">DIWALI 2027 CHIT SCHEME • 10 MONTHS</div>
+    </header>
+
+    <!-- SILVER PLAN -->
+    <section class="plan-box silver">
+      <div class="plan-pill">SILVER PLAN • ₹300 / Month × 10</div>
+      <div class="offer-badge">
+        <!-- Gleaming 3g Silver Coin Icon -->
+        <svg viewBox="0 0 56 56" width="46" height="46" aria-hidden="true">
+          <defs>
+            <linearGradient id="coinSilver3" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#f8fafc"/>
+              <stop offset="50%" stop-color="#cbd5e1"/>
+              <stop offset="100%" stop-color="#64748b"/>
+            </linearGradient>
+          </defs>
+          <circle cx="28" cy="28" r="24" fill="url(#coinSilver3)" stroke="#f1f5f9" stroke-width="2"/>
+          <circle cx="28" cy="28" r="19" fill="none" stroke="#475569" stroke-width="1.2" stroke-dasharray="3 2"/>
+          <text x="28" y="33" text-anchor="middle" font-size="14" font-weight="900" fill="#0f172a">3g</text>
+        </svg>
+        <div class="offer-text">
+          <div class="offer-main">FREE: 3g Pure Silver Coin + Small Sweet Box</div>
+          <div class="offer-sub">15cm Sparklers, Special &amp; Deluxe Pots &amp; Chakkars</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOLD PLAN -->
+    <section class="plan-box gold">
+      <div class="plan-pill">GOLD PLAN • ₹500 / Month × 10</div>
+      <div class="offer-badge">
+        <!-- Gleaming 5g Silver Coin Icon -->
+        <svg viewBox="0 0 56 56" width="46" height="46" aria-hidden="true">
+          <defs>
+            <linearGradient id="coinSilver5" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="45%" stop-color="#e2e8f0"/>
+              <stop offset="100%" stop-color="#94a3b8"/>
+            </linearGradient>
+          </defs>
+          <circle cx="28" cy="28" r="24" fill="url(#coinSilver5)" stroke="#fde047" stroke-width="2.2"/>
+          <circle cx="28" cy="28" r="19" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 2"/>
+          <text x="28" y="33" text-anchor="middle" font-size="14" font-weight="900" fill="#0f172a">5g</text>
+        </svg>
+        <div class="offer-text">
+          <div class="offer-main">FREE: 5g Pure Silver Coin + Small Sweet Box</div>
+          <div class="offer-sub">+ Free Local Home Delivery • 15cm &amp; 30cm Sparklers</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 PACK OPTIONS -->
+    <div class="packs-bar">
+      <strong>3 PACK OPTIONS:</strong>
+      <span>1. Kids Special &nbsp;•&nbsp; 2. Kids + Night Shots &nbsp;•&nbsp; 3. All-in-One Family</span>
+    </div>
+
+    <!-- FOOTER WITH FLOWER POTS -->
+    <footer class="poster-footer">
+      <svg viewBox="0 0 48 56" width="38" height="44" aria-hidden="true">
+        <path d="M24 24 L13 52 H35 Z" fill="#f43f5e" stroke="#fde047" stroke-width="1.4"/>
+        <path d="M24 22 V5 M24 22 C18 12, 12 9, 7 12 M24 22 C30 12, 36 9, 41 12" stroke="#fde047" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="24" cy="5" r="2.2" fill="#fff"/>
+        <circle cx="7" cy="12" r="2" fill="#22d3ee"/>
+        <circle cx="41" cy="12" r="2" fill="#fbbf24"/>
+      </svg>
+
+      <div class="gpay-pill">Easy Monthly Payment via Google Pay (GPay) • Join Now!</div>
+
+      <svg viewBox="0 0 48 56" width="38" height="44" aria-hidden="true">
+        <path d="M24 24 L13 52 H35 Z" fill="#f43f5e" stroke="#fde047" stroke-width="1.4"/>
+        <path d="M24 22 V5 M24 22 C18 12, 12 9, 7 12 M24 22 C30 12, 36 9, 41 12" stroke="#fde047" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="24" cy="5" r="2.2" fill="#fff"/>
+        <circle cx="7" cy="12" r="2" fill="#22d3ee"/>
+        <circle cx="41" cy="12" r="2" fill="#fbbf24"/>
+      </svg>
+    </footer>
+  </article>
+</body>
+</html>
