@@ -203,7 +203,7 @@ window.CATALOG_ITEMS = [
 window.COMBO_PACKS = {
   silver: {
     title: "Silver Family Combo",
-    subtitle: "For ₹300/month Plan (₹3,000 crackers + 1g Pure Silver Coin FREE)",
+    subtitle: "For ₹300/month Plan (₹3,000 crackers + Hot Box / Kettle / Gold Covering Haram + Sweet Box)",
     totalValue: 3000,
     items: [
       { id: 150, qty: 2 }, // 15Cm Electric = 160
@@ -234,7 +234,7 @@ window.COMBO_PACKS = {
   },
   gold: {
     title: "Gold Celebration Combo",
-    subtitle: "For ₹500/month Plan (₹5,000 crackers + 2g Pure Silver Coin FREE)",
+    subtitle: "For ₹500/month Plan (₹5,000 crackers + Hair Dryer / Iron Box / Gold Covering Haram + Sweet Box)",
     totalValue: 5000,
     items: [
       { id: 150, qty: 2 }, // 15Cm Electric = 160

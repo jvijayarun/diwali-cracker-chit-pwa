@@ -174,8 +174,8 @@
     document.getElementById("share-scheme-home").addEventListener("click", () => {
       const msg =
         `🪔 Join ${cfg.shopName} 10-Month Diwali Chit!\n` +
-        `• ₹300/mo → ₹3,000 Crackers + 1g Pure Silver Coin FREE!\n` +
-        `• ₹500/mo → ₹5,000 Crackers + 2g Pure Silver Coin FREE!\n` +
+        `• ₹300/mo → ₹3,000 Crackers + FREE Gift (Hot Box / Kettle / Gold Covering Haram) + Small Sweet Box!\n` +
+        `• ₹500/mo → ₹5,000 Crackers + FREE Gift (Hair Dryer / Iron Box / Gold Covering Haram) + Small Sweet Box!\n` +
         `3 Pack Options: Kids Special, Kids + Night Shots, All-in-One Family!\n` +
         `Check schemes & pay via GPay: ${window.location.href}`;
       window.open(buildWhatsAppUrl(msg), "_blank", "noopener");
@@ -374,8 +374,8 @@
       <div class="info-card" style="margin-bottom:10px;background:#231f4a">
         <strong>Chit Allowance Check:</strong><br/>
         <small style="color:#d6d1f0">
-          • Silver Plan (₹3,000 + 1g Silver Coin): ${silverDiff >= 0 ? `₹${silverDiff} remaining` : `₹${Math.abs(silverDiff)} extra`}<br/>
-          • Gold Plan (₹5,000 + 2g Silver Coin): ${goldDiff >= 0 ? `₹${goldDiff} remaining` : `₹${Math.abs(goldDiff)} extra`}
+          • Silver Plan (₹3,000 + Hot Box / Kettle / Haram + Sweet Box): ${silverDiff >= 0 ? `₹${silverDiff} remaining` : `₹${Math.abs(silverDiff)} extra`}<br/>
+          • Gold Plan (₹5,000 + Hair Dryer / Iron Box / Haram + Sweet Box): ${goldDiff >= 0 ? `₹${goldDiff} remaining` : `₹${Math.abs(goldDiff)} extra`}
         </small>
       </div>
     `;
@@ -517,7 +517,7 @@
 
         <div style="font-size:0.9rem">
           Paid so far: <strong>₹${paidAmount.toLocaleString("en-IN")}</strong> / ₹${scheme.totalPaid.toLocaleString("en-IN")}
-          (Diwali Value: <strong style="color:#fde047">₹${scheme.totalValue.toLocaleString("en-IN")}${scheme.silverCoinGrams ? ` + ${scheme.silverCoinGrams}g Silver Coin` : ""}</strong>)
+          (Diwali Value: <strong style="color:#fde047">₹${scheme.totalValue.toLocaleString("en-IN")} + Free Gift &amp; Sweet Box</strong>)
         </div>
         <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
 

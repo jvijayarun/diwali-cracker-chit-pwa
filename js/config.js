@@ -25,8 +25,8 @@ window.SHOP_CONFIG = {
       totalPaid: 3000,
       bonusPercent: 0,
       totalValue: 3000,
-      silverCoinGrams: 1,
-      deliveryNote: "Free local pickup or pooled delivery (₹60–₹100) + 1g Pure Silver Coin FREE"
+      giftSummary: "Hot Box / Electric Kettle / Gold Covering Haram + Small Sweet Box FREE",
+      deliveryNote: "Free local pickup or pooled delivery (₹60–₹100)"
     },
     gold: {
       id: "gold",
@@ -36,8 +36,8 @@ window.SHOP_CONFIG = {
       totalPaid: 5000,
       bonusPercent: 0,
       totalValue: 5000,
-      silverCoinGrams: 2,
-      deliveryNote: "Free local home delivery included + 2g Pure Silver Coin FREE"
+      giftSummary: "Hair Dryer / Iron Box / Gold Covering Haram + Small Sweet Box FREE",
+      deliveryNote: "Free local home delivery included"
     }
   },
 
@@ -56,7 +56,7 @@ window.SHOP_CONFIG = {
 
   rules: [
     "Pay monthly installment between the 1st and 10th of each month via GPay.",
-    "Complete all 10 months to unlock your FREE Pure Silver Coin (1g for Silver Plan / 2g for Gold Plan).",
+    "Complete all 10 months to unlock your FREE Gift Choice (Hot Box / Kettle / Hair Dryer / Iron Box / Gold Covering Haram) + Small Sweet Box.",
     "No cash refunds after stock booking in August; incomplete members receive crackers equal to the amount paid."
   ]
 };
