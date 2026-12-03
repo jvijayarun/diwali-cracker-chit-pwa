@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>வெங்கடேசா கிராக்கர்ஸ் — தீபாவளி 2027 பிரவுச்சர்</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px 12px 36px;
+      background: #070612;
+      font-family: "Noto Sans Tamil", "Nirmala UI", "Latha", system-ui, sans-serif;
+      color: #f8f6ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      max-width: 520px;
+      width: 100%;
+    }
+
+    .tbtn {
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      background: #1a163a;
+      color: #fde68a;
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .tbtn.primary {
+      background: linear-gradient(135deg, #fde047, #f59e0b);
+      color: #161026;
+      border-color: transparent;
+    }
+
+    .poster {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(244, 63, 94, 0.24), transparent 34%),
+        radial-gradient(circle at 84% 10%, rgba(34, 211, 238, 0.22), transparent 34%),
+        radial-gradient(circle at 50% 92%, rgba(251, 191, 36, 0.18), transparent 40%),
+        linear-gradient(180deg, #100d28 0%, #17123b 52%, #0d0a21 100%);
+      border: 2.5px solid #fbbf24;
+      border-radius: 26px;
+      padding: 20px 16px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), inset 0 0 0 1px rgba(253, 224, 71, 0.25);
+      overflow: hidden;
+    }
+
+    .poster-header {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .logo-ring {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 8px;
+      border-radius: 50%;
+      border: 2px solid #fbbf24;
+      box-shadow: 0 0 20px rgba(251, 191, 36, 0.45);
+      overflow: hidden;
+      background: #0f0d24;
+    }
+
+    .logo-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .poster-header h1 {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 900;
+      background: linear-gradient(180deg, #fffbeb 0%, #fde047 52%, #f59e0b 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .poster-sub {
+      margin: 4px 0 0;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #67e8f9;
+    }
+
+    .plan-box {
+      border-radius: 18px;
+      padding: 13px 12px 12px;
+      margin-bottom: 12px;
+      background: rgba(16, 13, 40, 0.88);
+    }
+
+    .plan-box.silver {
+      border: 1.5px solid rgba(103, 232, 249, 0.55);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.14);
+    }
+
+    .plan-box.gold {
+      border: 1.5px solid rgba(251, 191, 36, 0.72);
+      box-shadow: 0 0 20px rgba(251, 191, 36, 0.18);
+    }
+
+    .plan-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .plan-pill {
+      font-size: 0.74rem;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .silver .plan-pill {
+      background: linear-gradient(135deg, #e2e8f0, #94a3b8);
+      color: #0f172a;
+    }
+
+    .gold .plan-pill {
+      background: linear-gradient(135deg, #fde047, #f59e0b);
+      color: #1c1002;
+    }
+
+    .plan-rate {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .plan-rate small {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+
+    .gift-heading {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: #fde047;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .gift-grid {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+    }
+
+    .gift-item {
+      flex: 1;
+      min-width: 0;
+      background: rgba(35, 31, 74, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 6px 3px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .gift-item.sweet {
+      border-color: rgba(251, 113, 133, 0.55);
+      background: rgba(76, 20, 52, 0.55);
+    }
+
+    .gift-label {
+      font-size: 0.62rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #f8f6ff;
+    }
+
+    .gift-sep {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.62rem;
+      font-weight: 900;
+      color: #fde047;
+      flex-shrink: 0;
+    }
+
+    .gift-sep.plus {
+      font-size: 1rem;
+      color: #67e8f9;
+    }
+
+    .packs-bar {
+      background: rgba(35, 31, 74, 0.88);
+      border: 1px solid rgba(167, 139, 250, 0.45);
+      border-radius: 14px;
+      padding: 10px 10px;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .packs-bar strong {
+      display: block;
+      font-size: 0.76rem;
+      color: #fde047;
+      margin-bottom: 4px;
+    }
+
+    .packs-bar span {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #e9e4ff;
+      line-height: 1.4;
+    }
+
+    .refer-note {
+      text-align: center;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #fde68a;
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px dashed rgba(251, 191, 36, 0.45);
+      border-radius: 10px;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+    }
+
+    .poster-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .gpay-pill {
+      flex: 1;
+      text-align: center;
+      background: linear-gradient(135deg, #fde047, #f59e0b);
+      color: #161026;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 10px 10px;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .poster { box-shadow: none; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="tbtn" href="index.html">← ஆப் முகப்பு</a>
+    <a class="tbtn" href="brochure.html">English</a>
+    <a class="tbtn" href="brochure-silver-ta.html">வெள்ளி நாணயம் பிரவுச்சர்</a>
+    <a class="tbtn primary" href="assets/whatsapp-brochure-ta.jpg" download="venkatesa-crackers-brochure-ta.jpg">⬇ Download Poster JPG</a>
+    <button class="tbtn" type="button" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <article class="poster" aria-label="வெங்கடேசா கிராக்கர்ஸ் தீபாவளி 2027 பிரவுச்சர்">
+    <header class="poster-header">
+      <div class="logo-ring">
+        <img src="assets/venkatesa-logo.png" alt="Venkatesa Crackers Logo" />
+      </div>
+      <h1>வெங்கடேசா கிராக்கர்ஸ்</h1>
+      <p class="poster-sub">தீபாவளி 2027 பட்டாசு சீட்டு • 10 மாதங்கள்</p>
+    </header>
+
+    <!-- SILVER PLAN -->
+    <section class="plan-box silver">
+      <div class="plan-top">
+        <span class="plan-pill">சில்வர் திட்டம்</span>
+        <div class="plan-rate">₹300 <small>/ மாதம் × 10</small></div>
+      </div>
+      <div class="gift-heading">ஏதேனும் 1 பேக் + இலவச பரிசு (ஏதேனும் 1) + சிறிய ஸ்வீட் பாக்ஸ்:</div>
+
+      <div class="gift-grid">
+        <div class="gift-item">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <ellipse cx="32" cy="18" rx="20" ry="6" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/>
+            <rect x="25" y="10" width="14" height="5" rx="2.5" fill="#fbbf24"/>
+            <path d="M12 18 V37 Q12 46 32 46 Q52 46 52 37 V18 Z" fill="#cbd5e1" stroke="#f8fafc" stroke-width="1.2"/>
+            <path d="M12 24 Q32 30 52 24" stroke="#e11d48" stroke-width="5" fill="none"/>
+            <rect x="7" y="23" width="5" height="8" rx="2" fill="#1e293b"/>
+            <rect x="52" y="23" width="5" height="8" rx="2" fill="#1e293b"/>
+          </svg>
+          <span class="gift-label">ஹாட் பாக்ஸ்</span>
+        </div>
+
+        <span class="gift-sep">(அல்லது)</span>
+
+        <div class="gift-item">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <rect x="16" y="45" width="30" height="5" rx="2" fill="#334155"/>
+            <path d="M18 45 L21 17 H41 L44 45 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.3"/>
+            <path d="M19 17 L13 22 L19 26 Z" fill="#cbd5e1"/>
+            <ellipse cx="31" cy="16" rx="10" ry="3" fill="#1e293b"/>
+            <rect x="28" y="10" width="6" height="4" rx="1.5" fill="#fbbf24"/>
+            <path d="M41 21 C51 21, 51 39, 43 40" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+            <rect x="26" y="25" width="4" height="14" rx="2" fill="#38bdf8"/>
+          </svg>
+          <span class="gift-label">எலக்ட்ரிக் கெட்டில்</span>
+        </div>
+
+        <span class="gift-sep">(அல்லது)</span>
+
+        <div class="gift-item">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <path d="M16 10 C15 28, 22 40, 32 42 C42 40, 49 28, 48 10" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+            <path d="M19 14 C19 28, 25 36, 32 38 C39 36, 45 28, 45 14" fill="none" stroke="#fde047" stroke-width="2" stroke-dasharray="2 3"/>
+            <circle cx="32" cy="44" r="6" fill="#f59e0b" stroke="#fef08a" stroke-width="1.4"/>
+            <circle cx="32" cy="44" r="2.2" fill="#e11d48"/>
+            <circle cx="27" cy="49" r="1.8" fill="#fde047"/>
+            <circle cx="32" cy="51" r="2" fill="#fde047"/>
+            <circle cx="37" cy="49" r="1.8" fill="#fde047"/>
+          </svg>
+          <span class="gift-label">கோல்ட் கவரிங் ஹாரம்</span>
+        </div>
+
+        <span class="gift-sep plus">+</span>
+
+        <div class="gift-item sweet">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <rect x="12" y="22" width="40" height="24" rx="3" fill="#be123c" stroke="#fda4af" stroke-width="1.2"/>
+            <rect x="10" y="16" width="44" height="8" rx="2" fill="#f59e0b" stroke="#fef08a" stroke-width="1.2"/>
+            <rect x="29" y="16" width="6" height="30" fill="#fde047"/>
+            <circle cx="28" cy="13" r="4" fill="none" stroke="#fde047" stroke-width="2"/>
+            <circle cx="36" cy="13" r="4" fill="none" stroke="#fde047" stroke-width="2"/>
+            <circle cx="21" cy="34" r="3.5" fill="#fbbf24"/>
+            <circle cx="43" cy="34" r="3.5" fill="#fbbf24"/>
+          </svg>
+          <span class="gift-label">சிறிய ஸ்வீட் பாக்ஸ்</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOLD PLAN -->
+    <section class="plan-box gold">
+      <div class="plan-top">
+        <span class="plan-pill">கோல்டு திட்டம்</span>
+        <div class="plan-rate">₹500 <small>/ மாதம் × 10</small></div>
+      </div>
+      <div class="gift-heading">ஏதேனும் 1 பேக் + இலவச பரிசு (ஏதேனும் 1) + சிறிய ஸ்வீட் பாக்ஸ் (+ இலவச டெலிவரி):</div>
+
+      <div class="gift-grid">
+        <div class="gift-item">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <path d="M14 20 L42 15 L44 30 L14 27 Z" fill="#ec4899" stroke="#fbcfe8" stroke-width="1.2"/>
+            <rect x="9" y="20" width="6" height="7" rx="1" fill="#1e293b"/>
+            <circle cx="42" cy="22.5" r="7.5" fill="#db2777" stroke="#fbcfe8" stroke-width="1.2"/>
+            <path d="M31 28 L35 46 L42 45 L39 27 Z" fill="#1e293b"/>
+            <circle cx="42" cy="22.5" r="3.5" fill="#334155"/>
+          </svg>
+          <span class="gift-label">ஹேர் டிரையர்</span>
+        </div>
+
+        <span class="gift-sep">(அல்லது)</span>
+
+        <div class="gift-item">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <path d="M12 40 H52 L50 44 H10 Z" fill="#cbd5e1"/>
+            <path d="M12 40 C16 25, 28 24, 48 26 L51 40 Z" fill="#0284c7" stroke="#bae6fd" stroke-width="1.2"/>
+            <path d="M26 26 L31 15 H48 L46 26" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="38" cy="33" r="3" fill="#fbbf24"/>
+          </svg>
+          <span class="gift-label">அயர்ன் பாக்ஸ்</span>
+        </div>
+
+        <span class="gift-sep">(அல்லது)</span>
+
+        <div class="gift-item">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <path d="M14 9 C13 28, 21 41, 32 43 C43 41, 51 28, 50 9" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M18 12 C18 27, 24 36, 32 38 C40 36, 46 27, 46 12" fill="none" stroke="#fef08a" stroke-width="2" stroke-dasharray="2 2.5"/>
+            <path d="M25 41 L32 51 L39 41 Z" fill="#fbbf24" stroke="#fef08a" stroke-width="1.2"/>
+            <circle cx="32" cy="44" r="2.2" fill="#e11d48"/>
+            <circle cx="24" cy="48" r="1.7" fill="#fde047"/>
+            <circle cx="40" cy="48" r="1.7" fill="#fde047"/>
+          </svg>
+          <span class="gift-label">கோல்ட் கவரிங் ஹாரம்</span>
+        </div>
+
+        <span class="gift-sep plus">+</span>
+
+        <div class="gift-item sweet">
+          <svg viewBox="0 0 64 56" width="48" height="42" aria-hidden="true">
+            <rect x="12" y="22" width="40" height="24" rx="3" fill="#be123c" stroke="#fda4af" stroke-width="1.2"/>
+            <rect x="10" y="16" width="44" height="8" rx="2" fill="#f59e0b" stroke="#fef08a" stroke-width="1.2"/>
+            <rect x="29" y="16" width="6" height="30" fill="#fde047"/>
+            <circle cx="28" cy="13" r="4" fill="none" stroke="#fde047" stroke-width="2"/>
+            <circle cx="36" cy="13" r="4" fill="none" stroke="#fde047" stroke-width="2"/>
+            <circle cx="21" cy="34" r="3.5" fill="#fbbf24"/>
+            <circle cx="43" cy="34" r="3.5" fill="#fbbf24"/>
+          </svg>
+          <span class="gift-label">சிறிய ஸ்வீட் பாக்ஸ்</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 PACK OPTIONS -->
+    <div class="packs-bar">
+      <strong>பரிந்துரைக்கப்படும் பட்டாசு பேக்குகள் (ஏதேனும் 1 தேர்வு):</strong>
+      <span>1. கிட்ஸ் ஸ்பெஷல் &nbsp;•&nbsp; 2. கிட்ஸ் + நைட் ஷாட்ஸ் &nbsp;•&nbsp; 3. ஆல்-இன்-ஒன் குடும்ப பேக்</span>
+    </div>
+
+    <div class="refer-note">• 5 பேருக்கு மேல் நண்பர்களைச் சேர்த்தால் சிறப்புப் பரிசு வழங்கப்படும்!</div>
+
+    <footer class="poster-footer">
+      <svg viewBox="0 0 48 56" width="38" height="44" aria-hidden="true">
+        <path d="M24 24 L13 52 H35 Z" fill="#f43f5e" stroke="#fde047" stroke-width="1.4"/>
+        <path d="M24 22 V5 M24 22 C18 12, 12 9, 7 12 M24 22 C30 12, 36 9, 41 12" stroke="#fde047" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="24" cy="5" r="2.2" fill="#fff"/>
+        <circle cx="7" cy="12" r="2" fill="#22d3ee"/>
+        <circle cx="41" cy="12" r="2" fill="#fbbf24"/>
+      </svg>
+
+      <div class="gpay-pill">Google Pay (GPay) மூலம் எளிய மாதத் தவணை • இன்றே சேருங்கள்!</div>
+
+      <svg viewBox="0 0 48 56" width="38" height="44" aria-hidden="true">
+        <path d="M24 24 L13 52 H35 Z" fill="#f43f5e" stroke="#fde047" stroke-width="1.4"/>
+        <path d="M24 22 V5 M24 22 C18 12, 12 9, 7 12 M24 22 C30 12, 36 9, 41 12" stroke="#fde047" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="24" cy="5" r="2.2" fill="#fff"/>
+        <circle cx="7" cy="12" r="2" fill="#22d3ee"/>
+        <circle cx="41" cy="12" r="2" fill="#fbbf24"/>
+      </svg>
+    </footer>
+  </article>
+</body>
+</html>
