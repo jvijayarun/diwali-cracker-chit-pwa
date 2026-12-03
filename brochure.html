@@ -183,22 +183,65 @@
     }
 
     .gift-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
     }
 
     .gift-item {
+      flex: 1;
+      min-width: 0;
       background: rgba(35, 31, 74, 0.85);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 12px;
-      padding: 6px 4px;
+      padding: 6px 3px;
       text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
       gap: 4px;
+    }
+
+    .gift-sep {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      font-weight: 900;
+      color: #fde047;
+      flex-shrink: 0;
+      padding: 0 1px;
+    }
+
+    .gift-sep.plus {
+      font-size: 1.05rem;
+      color: #67e8f9;
+    }
+
+    .crackers-note {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #a5f3fc;
+      margin-bottom: 5px;
+    }
+
+    .gold .crackers-note {
+      color: #fde68a;
+    }
+
+    .refer-note {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #fde68a;
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px dashed rgba(251, 191, 36, 0.45);
+      border-radius: 10px;
+      padding: 6px 10px;
+      margin-bottom: 10px;
     }
 
     .gift-item.sweet {
@@ -288,12 +331,13 @@
         <span class="plan-pill">SILVER PLAN</span>
         <div class="plan-rate">₹300 <small>/ Month × 10</small></div>
       </div>
+      <div class="crackers-note">₹3,000 Worth of Crackers (Choose Any 1 Pack)</div>
       <div class="gift-heading">FREE Gift (Choose Any 1) + Small Sweet Box:</div>
 
       <div class="gift-grid">
         <!-- 1. Hot Box -->
         <div class="gift-item">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <ellipse cx="32" cy="18" rx="20" ry="6" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/>
             <rect x="25" y="10" width="14" height="5" rx="2.5" fill="#fbbf24"/>
             <path d="M12 18 V37 Q12 46 32 46 Q52 46 52 37 V18 Z" fill="#cbd5e1" stroke="#f8fafc" stroke-width="1.2"/>
@@ -304,9 +348,11 @@
           <span class="gift-label">Hot Box</span>
         </div>
 
+        <span class="gift-sep">(or)</span>
+
         <!-- 2. Electric Kettle -->
         <div class="gift-item">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <rect x="16" y="45" width="30" height="5" rx="2" fill="#334155"/>
             <path d="M18 45 L21 17 H41 L44 45 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.3"/>
             <path d="M19 17 L13 22 L19 26 Z" fill="#cbd5e1"/>
@@ -318,9 +364,11 @@
           <span class="gift-label">Electric Kettle</span>
         </div>
 
+        <span class="gift-sep">(or)</span>
+
         <!-- 3. Gold Covering Haram -->
         <div class="gift-item">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <path d="M16 10 C15 28, 22 40, 32 42 C42 40, 49 28, 48 10" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
             <path d="M19 14 C19 28, 25 36, 32 38 C39 36, 45 28, 45 14" fill="none" stroke="#fde047" stroke-width="2" stroke-dasharray="2 3"/>
             <circle cx="32" cy="44" r="6" fill="#f59e0b" stroke="#fef08a" stroke-width="1.4"/>
@@ -332,9 +380,11 @@
           <span class="gift-label">Gold Covering Haram</span>
         </div>
 
+        <span class="gift-sep plus">+</span>
+
         <!-- 4. Small Sweet Box -->
         <div class="gift-item sweet">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <rect x="12" y="22" width="40" height="24" rx="3" fill="#be123c" stroke="#fda4af" stroke-width="1.2"/>
             <rect x="10" y="16" width="44" height="8" rx="2" fill="#f59e0b" stroke="#fef08a" stroke-width="1.2"/>
             <rect x="29" y="16" width="6" height="30" fill="#fde047"/>
@@ -343,7 +393,7 @@
             <circle cx="21" cy="34" r="3.5" fill="#fbbf24"/>
             <circle cx="43" cy="34" r="3.5" fill="#fbbf24"/>
           </svg>
-          <span class="gift-label">+ Small Sweet Box</span>
+          <span class="gift-label">Small Sweet Box</span>
         </div>
       </div>
     </section>
@@ -354,12 +404,13 @@
         <span class="plan-pill">GOLD PLAN</span>
         <div class="plan-rate">₹500 <small>/ Month × 10</small></div>
       </div>
+      <div class="crackers-note">₹5,000 Worth of Crackers (Choose Any 1 Pack)</div>
       <div class="gift-heading">FREE Gift (Choose Any 1) + Small Sweet Box (+ Free Delivery):</div>
 
       <div class="gift-grid">
         <!-- 1. Hair Dryer -->
         <div class="gift-item">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <path d="M14 20 L42 15 L44 30 L14 27 Z" fill="#ec4899" stroke="#fbcfe8" stroke-width="1.2"/>
             <rect x="9" y="20" width="6" height="7" rx="1" fill="#1e293b"/>
             <circle cx="42" cy="22.5" r="7.5" fill="#db2777" stroke="#fbcfe8" stroke-width="1.2"/>
@@ -369,9 +420,11 @@
           <span class="gift-label">Hair Dryer</span>
         </div>
 
+        <span class="gift-sep">(or)</span>
+
         <!-- 2. Iron Box -->
         <div class="gift-item">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <path d="M12 40 H52 L50 44 H10 Z" fill="#cbd5e1"/>
             <path d="M12 40 C16 25, 28 24, 48 26 L51 40 Z" fill="#0284c7" stroke="#bae6fd" stroke-width="1.2"/>
             <path d="M26 26 L31 15 H48 L46 26" fill="none" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -380,9 +433,11 @@
           <span class="gift-label">Iron Box</span>
         </div>
 
+        <span class="gift-sep">(or)</span>
+
         <!-- 3. Gold Covering Haram -->
         <div class="gift-item">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <path d="M14 9 C13 28, 21 41, 32 43 C43 41, 51 28, 50 9" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
             <path d="M18 12 C18 27, 24 36, 32 38 C40 36, 46 27, 46 12" fill="none" stroke="#fef08a" stroke-width="2" stroke-dasharray="2 2.5"/>
             <path d="M25 41 L32 51 L39 41 Z" fill="#fbbf24" stroke="#fef08a" stroke-width="1.2"/>
@@ -393,9 +448,11 @@
           <span class="gift-label">Gold Covering Haram</span>
         </div>
 
+        <span class="gift-sep plus">+</span>
+
         <!-- 4. Small Sweet Box -->
         <div class="gift-item sweet">
-          <svg viewBox="0 0 64 56" width="54" height="48" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="50" height="44" aria-hidden="true">
             <rect x="12" y="22" width="40" height="24" rx="3" fill="#be123c" stroke="#fda4af" stroke-width="1.2"/>
             <rect x="10" y="16" width="44" height="8" rx="2" fill="#f59e0b" stroke="#fef08a" stroke-width="1.2"/>
             <rect x="29" y="16" width="6" height="30" fill="#fde047"/>
@@ -404,16 +461,18 @@
             <circle cx="21" cy="34" r="3.5" fill="#fbbf24"/>
             <circle cx="43" cy="34" r="3.5" fill="#fbbf24"/>
           </svg>
-          <span class="gift-label">+ Small Sweet Box</span>
+          <span class="gift-label">Small Sweet Box</span>
         </div>
       </div>
     </section>
 
     <!-- 3 PACK OPTIONS -->
     <div class="packs-bar">
-      <strong>3 CRACKER PACK OPTIONS IN BOTH SCHEMES:</strong>
+      <strong>RECOMMENDED CRACKER PACKS (Choose Any 1):</strong>
       <span>1. Kids Special &nbsp;•&nbsp; 2. Kids + Night Shots &nbsp;•&nbsp; 3. All-in-One Family</span>
     </div>
+
+    <div class="refer-note">• Special gift will be provided if you refer more than 5 people!</div>
 
     <!-- FOOTER WITH FLOWER POTS -->
     <footer class="poster-footer">
